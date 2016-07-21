@@ -8,6 +8,9 @@ not much difference between tapping in the right or wrong time
 right part of the beard disappears very slowly 
 
 
+
+
+
 ## Table of Contents
   * [Game Design](#game-design)
     * [Objective](#objective)
@@ -70,6 +73,13 @@ _planing your game_
 #### Week 2: July 21st
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
+
+*Game over
+ *Time out 
+ *Too much hair growth 
+ *Too little hair left (fully shaved) WHY? A gentleman always has some stubble. 
+
+
 
 #### Week 3
 * [goals for the week]
