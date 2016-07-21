@@ -75,9 +75,9 @@ _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 
 *Game over
- **Time out 
- **Too much hair growth 
- **Too little hair left (fully shaved) WHY? A gentleman always has some stubble. 
+*Time out 
+*Too much hair growth 
+*Too little hair left (fully shaved) WHY? A gentleman always has some stubble. 
 
 
 
