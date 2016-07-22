@@ -78,8 +78,8 @@ _finishing a playable build_
 
 ***
 
-1. Time out
-2. Too much hair growth
+~1. Time out~
+~2. Too much hair growth~
 3. Too little hair left (fully shaved) WHY? Causes exponential growth in a specific node
 
 
