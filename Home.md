@@ -87,6 +87,8 @@ _finishing a playable build_
 #### Week 3
 * [goals for the week]
 
+*Quantom goal would be to make it so that people can take picture of themselves their beard gets recognized and they can just have the same game playing
+
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
 
