@@ -74,10 +74,6 @@ _planing your game_
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 
-*Game over
-
-***
-
 ~1. Time out~
 ~2. Too much hair growth~
 3. Too little hair left (fully shaved) WHY? Causes exponential growth in a specific node
