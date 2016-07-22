@@ -6,7 +6,7 @@ ryan couldn't figure out it's tapping thought it's swiping
 punishment when they are not doing it right 
 not much difference between tapping in the right or wrong time 
 right part of the beard disappears very slowly 
-
+make the restart button show only when game over happens. Then player sees only play button dim light whatever it takes so they know where to click and change of the state back into the playing mode.
 
 
 
