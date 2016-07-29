@@ -1,19 +1,23 @@
 Welcome to the Trimmify wiki!
 
+High Score: UI system 
+Particle effect: clipping noise when pressed down 
+ryan couldn't figure out it's tapping thought it's swiping 
+make the restart button show only when game over happens. Then player sees only play button dim light whatever it takes so they know where to click and change of the state back into the playing mode.
+Have social media feature 
+
+
+
 
 if it's done then no score game over them
-ryan couldn't figure out it's tapping thought it's swiping 
 punishment when they are not doing it right 
 not much difference between tapping in the right or wrong time 
 right part of the beard disappears very slowly 
-make the restart button show only when game over happens. Then player sees only play button dim light whatever it takes so they know where to click and change of the state back into the playing mode.
 health bar is not obvious 
 the time doesn't matter cause bear growth takes only a few seconds 
 Show a fucking scissors so people know to cut and clip 
-Play button is not going away 
 time shouldn't start until press played 
-clipping noise when pressed down 
-UI system 
+
 
 
 
